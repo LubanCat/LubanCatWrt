@@ -72,6 +72,30 @@ define Device/firefly_roc-rk3328-cc
 endef
 TARGET_DEVICES += firefly_roc-rk3328-cc
 
+define Device/embedfire_lubancat-2
+  DEVICE_VENDOR := EmbedFire
+  DEVICE_MODEL := LubanCat-2
+  SOC := rk3568
+  DEVICE_PACKAGES := kmod-r8169 -urngd kmod-ata-ahci
+endef
+TARGET_DEVICES += embedfire_lubancat-2
+
+define Device/embedfire_lubancat-2n
+  DEVICE_VENDOR := EmbedFire
+  DEVICE_MODEL := LubanCat-2N
+  SOC := rk3568
+  DEVICE_PACKAGES := kmod-r8125 -urngd kmod-ata-ahci
+endef
+TARGET_DEVICES += embedfire_lubancat-2n
+
+define Device/embedfire_lubancat-2io
+  DEVICE_VENDOR := EmbedFire
+  DEVICE_MODEL := LubanCat-2IO
+  SOC := rk3568
+  DEVICE_PACKAGES := kmod-r8169 -urngd kmod-ata-ahci
+endef
+TARGET_DEVICES += embedfire_lubancat-2io
+
 define Device/friendlyarm_nanopc-t4
   $(Device/rk3399)
   DEVICE_VENDOR := FriendlyARM
