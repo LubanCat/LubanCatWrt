@@ -323,6 +323,26 @@ define U-Boot/rock-3b-rk3568
     radxa_rock-3b
 endef
 
+define U-Boot/lubancat-2-rk3568
+  $(U-Boot/rk3568/Default)
+  NAME:=LubanCat-2
+  BUILD_DEVICES:= \
+    embedfire_lubancat-2
+endef
+
+define U-Boot/lubancat-2n-rk3568
+  $(U-Boot/rk3568/Default)
+  NAME:=LubanCat-2N
+  BUILD_DEVICES:= \
+    embedfire_lubancat-2n
+endef
+
+define U-Boot/lubancat-2io-rk3568
+  $(U-Boot/rk3568/Default)
+  NAME:=LubanCat-2IO
+  BUILD_DEVICES:= \
+    embedfire_lubancat-2io
+endef
 
 # RK3576 boards
 
@@ -484,7 +504,10 @@ UBOOT_TARGETS := \
   nanopi-r6c-rk3588s \
   nanopi-r6s-rk3588s \
   rock5a-rk3588s \
-  rock-5c-rk3588s
+  rock-5c-rk3588s \
+  lubancat-2-rk3568 \
+  lubancat-2n-rk3568 \
+  lubancat-2io-rk3568
 
 UBOOT_CONFIGURE_VARS += USE_PRIVATE_LIBGCC=yes
 
