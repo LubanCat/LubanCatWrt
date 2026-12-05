@@ -17,6 +17,8 @@ rockchip_setup_interfaces()
 	friendlyarm,nanopi-r4s|\
 	friendlyarm,nanopi-r4s-enterprise|\
 	friendlyarm,nanopi-r6c|\
+    embedfire,lubancat2|\
+	embedfire,lubancat2io|\
 	hinlink,h66k|\
 	radxa,rockpi-e|\
 	xunlong,orangepi-r1-plus|\
@@ -69,6 +71,13 @@ rockchip_setup_interfaces()
 		ucidef_set_interface_lan 'eth0'
 		;;
 	esac
+	embedfire,lubancat2n)
+		ucidef_set_interfaces_lan_wan "eth1 eth2 eth3" "eth0"
+		;;
+	*)
+		ucidef_set_interface_lan 'eth0'
+		;;
+	esac
 }
 
 rockchip_setup_macs()
@@ -104,6 +113,9 @@ rockchip_setup_macs()
 	friendlyarm,nanopi-r3s|\
 	friendlyarm,nanopi-r5c|\
 	friendlyarm,nanopi-r6c|\
+	embedfire,lubancat2|\
+	embedfire,lubancat2n|\
+	embedfire,lubancat2io|\
 	friendlyarm,nanopi-r6s)
 		wan_mac=$(macaddr_generate_from_mmc_cid mmcblk*)
 		lan_mac=$(macaddr_add "$wan_mac" 1)
