@@ -70,7 +70,6 @@ rockchip_setup_interfaces()
 	*)
 		ucidef_set_interface_lan 'eth0'
 		;;
-	esac
 	embedfire,lubancat2n)
 		ucidef_set_interfaces_lan_wan "eth1 eth2 eth3" "eth0"
 		;;
