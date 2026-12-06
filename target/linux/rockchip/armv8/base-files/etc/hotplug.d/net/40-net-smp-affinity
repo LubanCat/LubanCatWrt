@@ -36,6 +36,7 @@ hinlink,h28k|\
 hinlink,h66k|\
 embedfire,lubancat1n|\
 embedfire,lubancat2|\
+embedfire,lubancat2io|\
 linkease,easepi-r1|\
 lunzn,fastrhino-r66s|\
 radxa,e20c|\
@@ -100,4 +101,3 @@ embedfire,lubancat2n)
 	set_interface_core 1 "eth3-16"
 	;;
 esac
-
