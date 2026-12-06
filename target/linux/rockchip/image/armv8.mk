@@ -73,25 +73,25 @@ endef
 TARGET_DEVICES += firefly_roc-rk3328-cc
 
 define Device/embedfire_lubancat-2
+  $(Device/rk3568)
   DEVICE_VENDOR := EmbedFire
   DEVICE_MODEL := LubanCat-2
-  SOC := rk3568
   DEVICE_PACKAGES := kmod-r8169 -urngd kmod-ata-ahci
 endef
 TARGET_DEVICES += embedfire_lubancat-2
 
 define Device/embedfire_lubancat-2n
+  $(Device/rk3568)
   DEVICE_VENDOR := EmbedFire
   DEVICE_MODEL := LubanCat-2N
-  SOC := rk3568
   DEVICE_PACKAGES := kmod-r8125 -urngd kmod-ata-ahci
 endef
 TARGET_DEVICES += embedfire_lubancat-2n
 
 define Device/embedfire_lubancat-2io
+  $(Device/rk3568)
   DEVICE_VENDOR := EmbedFire
   DEVICE_MODEL := LubanCat-2IO
-  SOC := rk3568
   DEVICE_PACKAGES := kmod-r8169 -urngd kmod-ata-ahci
 endef
 TARGET_DEVICES += embedfire_lubancat-2io
